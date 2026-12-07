@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    margin: 0 10px;
+}
+
+article {
+    border: 1px solid #333333;
+    background-color: #fcfefe;
+    padding: 0 10px 10px;
+    margin-bottom: 10px;
+    display: flow-root;
+}
+
+article p {
+    font-size: 1.25em;
+    margin: 0;
+}
+
+article:nth-of-type(odd) img {
+    float: left;
+    margin-right: 10px;
+}
+
+
+article:nth-of-type(even) img {
+    float: right;
+    margin-left: 10px;
+}

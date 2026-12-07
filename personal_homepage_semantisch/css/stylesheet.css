@@ -1,0 +1,33 @@
+table.vrienden {
+    border-collapse: collapse;
+    text-align: left;
+    width: 100%;
+    font: normal 12px/150% Arial;
+    border: 1px solid #006699;
+    border-radius: 3px;
+}
+
+table.vrienden td, table.vrienden th {
+    padding: 3px 10px;
+}
+
+table.vrienden thead th {
+    background-color: #006699;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+table.vrienden tbody td {
+    color: #00496B;
+    border-left: 1px solid #E1EEF4;
+}
+
+table.vrienden tbody .alt td {
+    background: #E1EEF4;
+    color: #00496B;
+}
+
+table.vrienden tbody td:first-child {
+    border-left: none;
+}

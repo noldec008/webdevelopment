@@ -1,0 +1,37 @@
+.kalender {
+    border-collapse: collapse;
+    font-family: "Times New Roman", serif;
+    font-size: 1.1em;
+}
+
+.kalender th,
+.kalender td {
+    border: 1px dotted black;
+    padding: 2px 4px;
+    text-align: left;
+    width: 1.8em;
+}
+
+.kalender th.maand {
+    background-color: rgb(170, 170, 200);
+    text-align: center;
+}
+
+.kalender tr.dagen th {
+    color: rgb(200, 190, 240);
+    background-color: rgb(35, 37, 70);
+}
+
+.kalender td:first-child,
+.kalender td:last-child {
+    background-color: rgb(255, 220, 220);
+}
+
+.kalender td.feestdag {
+    background-color: rgb(250, 120, 120);
+}
+
+.kalender td.anderemaand {
+    background-color: rgb(210, 210, 210);
+    color: rgb(150, 150, 150);
+}
