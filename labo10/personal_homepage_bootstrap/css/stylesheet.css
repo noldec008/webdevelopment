@@ -1,0 +1,38 @@
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 56px;
+}
+
+.hero {
+    min-height: 100vh;
+    padding-top: 56px;
+    background: linear-gradient(135deg, #1f2937 0%, #3b82f6 100%);
+}
+
+.profielfoto {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform .2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+@media screen and (min-width: 992px) {
+    .hero {
+        min-height: 70vh;
+    }
+
+    .profielfoto {
+        width: 280px;
+        height: 280px;
+    }
+}
